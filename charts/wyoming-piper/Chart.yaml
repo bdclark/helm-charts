@@ -2,9 +2,9 @@ apiVersion: v2
 name: wyoming-piper
 description: Wyoming protocol server for Piper text to speech
 type: application
-version: "0.2.0"
+version: "0.2.1"
 # renovate: image=rhasspy/wyoming-piper
-appVersion: "2.5.4"
+appVersion: "2.5.5"
 icon: https://raw.githubusercontent.com/OHF-Voice/piper1-gpl/refs/heads/main/etc/logo.svg
 keywords:
   - tts
