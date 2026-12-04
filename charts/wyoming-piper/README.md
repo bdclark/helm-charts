@@ -1,7 +1,7 @@
 # Wyoming-Piper Helm Chart
 
-[![Version: 0.2.0](https://img.shields.io/badge/Version-0.2.0-informational?style=flat-square)](Chart.yaml)
-[![AppVersion: 2.5.4](https://img.shields.io/badge/AppVersion-2.5.4-informational?style=flat-square)](Chart.yaml)
+[![Version: 0.2.1](https://img.shields.io/badge/Version-0.2.1-informational?style=flat-square)](Chart.yaml)
+[![AppVersion: 2.5.5](https://img.shields.io/badge/AppVersion-2.5.5-informational?style=flat-square)](Chart.yaml)
 
 Wyoming protocol server for Piper text to speech
 
