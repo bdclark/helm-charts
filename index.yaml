@@ -6166,6 +6166,36 @@ entries:
         - name: Wyoming Piper GitHub
           url: https://github.com/rhasspy/wyoming-piper
     apiVersion: v2
+    appVersion: 2.5.5
+    created: "2026-12-04T23:13:48.242836531Z"
+    description: Wyoming protocol server for Piper text to speech
+    digest: 644339384a326e06c026ae49c1bfcf38b5df29d724b6868f7f387ccf967d8a3d
+    home: https://github.com/bdclark/helm-charts/tree/main/charts/wyoming-piper
+    icon: https://raw.githubusercontent.com/OHF-Voice/piper1-gpl/refs/heads/main/etc/logo.svg
+    keywords:
+    - tts
+    - piper
+    - wyoming
+    maintainers:
+    - email: brian@clark.zone
+      name: bdclark
+      url: https://github.com/bdclark
+    name: wyoming-piper
+    sources:
+    - https://github.com/bdclark/helm-charts/tree/main/charts/wyoming-piper
+    - https://github.com/rhasspy/wyoming-piper
+    type: application
+    urls:
+    - https://github.com/bdclark/helm-charts/releases/download/wyoming-piper-0.2.1/wyoming-piper-0.2.1.tgz
+    version: 0.2.1
+  - annotations:
+      artifacthub.io/license: MIT
+      artifacthub.io/links: |
+        - name: Chart Source
+          url: https://github.com/bdclark/helm-charts/tree/main/charts/wyoming-piper
+        - name: Wyoming Piper GitHub
+          url: https://github.com/rhasspy/wyoming-piper
+    apiVersion: v2
     appVersion: 2.5.4
     created: "2026-11-20T21:48:28.669318963Z"
     description: Wyoming protocol server for Piper text to speech
@@ -6398,4 +6428,4 @@ entries:
     urls:
     - https://github.com/bdclark/helm-charts/releases/download/wyoming-piper-0.1.0/wyoming-piper-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-03T10:50:21.775509365Z"
+generated: "2026-12-04T23:13:48.242956482Z"
