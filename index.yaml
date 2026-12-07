@@ -298,6 +298,38 @@ entries:
         - name: Bindery GitHub
           url: https://github.com/vavallee/bindery
     apiVersion: v2
+    appVersion: v1.54.0
+    created: "2026-12-07T11:50:30.296765007Z"
+    description: Automated ebook and audiobook download manager for Usenet and torrents
+    digest: 3ced5281dd528f74a4da2e9a9c7f2de9adbbfc8261a0cca090b9929b0f5bd74e
+    home: https://github.com/bdclark/helm-charts/tree/main/charts/bindery
+    icon: https://raw.githubusercontent.com/vavallee/bindery/main/.github/assets/logo.png
+    keywords:
+    - books
+    - ebooks
+    - audiobooks
+    - usenet
+    - torrent
+    maintainers:
+    - email: brian@clark.zone
+      name: bdclark
+      url: https://github.com/bdclark
+    name: bindery
+    sources:
+    - https://github.com/bdclark/helm-charts/tree/main/charts/bindery
+    - https://github.com/vavallee/bindery
+    type: application
+    urls:
+    - https://github.com/bdclark/helm-charts/releases/download/bindery-0.2.5/bindery-0.2.5.tgz
+    version: 0.2.5
+  - annotations:
+      artifacthub.io/license: MIT
+      artifacthub.io/links: |
+        - name: Chart Source
+          url: https://github.com/bdclark/helm-charts/tree/main/charts/bindery
+        - name: Bindery GitHub
+          url: https://github.com/vavallee/bindery
+    apiVersion: v2
     appVersion: v1.53.3
     created: "2026-11-28T05:55:49.366362757Z"
     description: Automated ebook and audiobook download manager for Usenet and torrents
@@ -6459,4 +6491,4 @@ entries:
     urls:
     - https://github.com/bdclark/helm-charts/releases/download/wyoming-piper-0.1.0/wyoming-piper-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-05T03:15:07.89210168Z"
+generated: "2026-12-07T11:50:30.297042776Z"
