@@ -1,7 +1,7 @@
 # Lidarr Helm Chart
 
-[![Version: 0.2.0](https://img.shields.io/badge/Version-0.2.0-informational?style=flat-square)](Chart.yaml)
-[![AppVersion: 3.1.6](https://img.shields.io/badge/AppVersion-3.1.6-informational?style=flat-square)](Chart.yaml)
+[![Version: 0.2.1](https://img.shields.io/badge/Version-0.2.1-informational?style=flat-square)](Chart.yaml)
+[![AppVersion: 8.1.2135](https://img.shields.io/badge/AppVersion-8.1.2135-informational?style=flat-square)](Chart.yaml)
 
 Music collection manager for usenet and torrent users
 
