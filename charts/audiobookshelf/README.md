@@ -1,7 +1,7 @@
 # Audiobookshelf Helm Chart
 
-[![Version: 0.2.0](https://img.shields.io/badge/Version-0.2.0-informational?style=flat-square)](Chart.yaml)
-[![AppVersion: 2.38.0](https://img.shields.io/badge/AppVersion-2.38.0-informational?style=flat-square)](Chart.yaml)
+[![Version: 0.2.1](https://img.shields.io/badge/Version-0.2.1-informational?style=flat-square)](Chart.yaml)
+[![AppVersion: 2.39.0](https://img.shields.io/badge/AppVersion-2.39.0-informational?style=flat-square)](Chart.yaml)
 
 Self-hosted audiobooks and podcast server
 
