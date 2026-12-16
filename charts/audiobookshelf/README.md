@@ -15,7 +15,7 @@ helm install audiobookshelf bdclark/audiobookshelf -f values.yaml
 
 ## Runtime Defaults
 
-By default, this chart follows upstream container behavior (root-compatible). 
+By default, this chart follows upstream container behavior (root-compatible).  
 Use the non-root profile below when your cluster policy requires non-root workloads.
 
 ## Environment Variables
