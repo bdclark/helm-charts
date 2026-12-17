@@ -1,7 +1,7 @@
 # Music-Assistant Helm Chart
 
-[![Version: 0.5.4](https://img.shields.io/badge/Version-0.5.4-informational?style=flat-square)](Chart.yaml)
-[![AppVersion: 2.10.16](https://img.shields.io/badge/AppVersion-2.10.16-informational?style=flat-square)](Chart.yaml)
+[![Version: 0.5.5](https://img.shields.io/badge/Version-0.5.5-informational?style=flat-square)](Chart.yaml)
+[![AppVersion: 2.11.0](https://img.shields.io/badge/AppVersion-2.11.0-informational?style=flat-square)](Chart.yaml)
 
 Music Assistant - Universal media library manager for streaming services and connected audio devices
 
