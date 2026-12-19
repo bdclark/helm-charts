@@ -2,9 +2,9 @@ apiVersion: v2
 name: nzbget
 description: Usenet downloader
 type: application
-version: "0.2.4"
+version: "0.2.5"
 # renovate: image=linuxserver/nzbget
-appVersion: "26.3.20261212"
+appVersion: "26.3.20261218"
 icon: https://nzbget.com/img/logo.svg
 keywords:
   - usenet
