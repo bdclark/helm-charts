@@ -1,7 +1,7 @@
 # Nzbget Helm Chart
 
-[![Version: 0.2.4](https://img.shields.io/badge/Version-0.2.4-informational?style=flat-square)](Chart.yaml)
-[![AppVersion: 26.3.20261212](https://img.shields.io/badge/AppVersion-26.3.20261212-informational?style=flat-square)](Chart.yaml)
+[![Version: 0.2.5](https://img.shields.io/badge/Version-0.2.5-informational?style=flat-square)](Chart.yaml)
+[![AppVersion: 26.3.20261218](https://img.shields.io/badge/AppVersion-26.3.20261218-informational?style=flat-square)](Chart.yaml)
 
 Usenet downloader
 
