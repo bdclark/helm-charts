@@ -1,7 +1,7 @@
 # Bindery Helm Chart
 
-[![Version: 0.2.7](https://img.shields.io/badge/Version-0.2.7-informational?style=flat-square)](Chart.yaml)
-[![AppVersion: v1.55.0](https://img.shields.io/badge/AppVersion-v1.55.0-informational?style=flat-square)](Chart.yaml)
+[![Version: 0.2.8](https://img.shields.io/badge/Version-0.2.8-informational?style=flat-square)](Chart.yaml)
+[![AppVersion: v1.56.0](https://img.shields.io/badge/AppVersion-v1.56.0-informational?style=flat-square)](Chart.yaml)
 
 Automated ebook and audiobook download manager for Usenet and torrents
 
