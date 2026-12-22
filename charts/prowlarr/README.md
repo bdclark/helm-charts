@@ -1,7 +1,7 @@
 # Prowlarr Helm Chart
 
-[![Version: 0.4.1](https://img.shields.io/badge/Version-0.4.1-informational?style=flat-square)](Chart.yaml)
-[![AppVersion: 3.1.0](https://img.shields.io/badge/AppVersion-3.1.0-informational?style=flat-square)](Chart.yaml)
+[![Version: 0.4.2](https://img.shields.io/badge/Version-0.4.2-informational?style=flat-square)](Chart.yaml)
+[![AppVersion: 3.2.1](https://img.shields.io/badge/AppVersion-3.2.1-informational?style=flat-square)](Chart.yaml)
 
 Indexer manager for usenet and torrent users
 
