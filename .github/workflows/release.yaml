@@ -11,6 +11,11 @@ permissions:
   contents: write
   packages: write
 
+# Releases share tags and the gh-pages index, regardless of the triggering SHA.
+concurrency:
+  group: release-charts
+  cancel-in-progress: false
+
 jobs:
   release:
     name: Release
