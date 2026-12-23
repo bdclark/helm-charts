@@ -11,6 +11,38 @@ entries:
         - name: Audiobookshelf GitHub
           url: https://github.com/advplyr/audiobookshelf
     apiVersion: v2
+    appVersion: 3.0.1
+    created: "2026-12-23T02:19:27.545476664Z"
+    description: Self-hosted audiobooks and podcast server
+    digest: 8dbecd48fb1f580e9336194bfc70bb3f176766790abf1817d23e5f1960569bc1
+    home: https://github.com/bdclark/helm-charts/tree/main/charts/audiobookshelf
+    icon: https://raw.githubusercontent.com/advplyr/audiobookshelf/refs/heads/master/client/static/icon.svg
+    keywords:
+    - audiobooks
+    - podcasts
+    - media
+    maintainers:
+    - email: brian@clark.zone
+      name: bdclark
+      url: https://github.com/bdclark
+    name: audiobookshelf
+    sources:
+    - https://github.com/bdclark/helm-charts/tree/main/charts/audiobookshelf
+    - https://github.com/advplyr/audiobookshelf
+    type: application
+    urls:
+    - https://github.com/bdclark/helm-charts/releases/download/audiobookshelf-0.2.3/audiobookshelf-0.2.3.tgz
+    version: 0.2.3
+  - annotations:
+      artifacthub.io/license: MIT
+      artifacthub.io/links: |
+        - name: Chart Source
+          url: https://github.com/bdclark/helm-charts/tree/main/charts/audiobookshelf
+        - name: Audiobookshelf
+          url: https://www.audiobookshelf.org
+        - name: Audiobookshelf GitHub
+          url: https://github.com/advplyr/audiobookshelf
+    apiVersion: v2
     appVersion: 3.0.0
     created: "2026-12-22T12:02:20.069986774Z"
     description: Self-hosted audiobooks and podcast server
@@ -7021,4 +7053,4 @@ entries:
     urls:
     - https://github.com/bdclark/helm-charts/releases/download/wyoming-piper-0.1.0/wyoming-piper-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-22T12:02:20.070306433Z"
+generated: "2026-12-23T02:19:27.545754272Z"
