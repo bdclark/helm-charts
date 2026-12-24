@@ -1,7 +1,7 @@
 # Radarr Helm Chart
 
-[![Version: 0.5.0](https://img.shields.io/badge/Version-0.5.0-informational?style=flat-square)](Chart.yaml)
-[![AppVersion: 7.0.3](https://img.shields.io/badge/AppVersion-7.0.3-informational?style=flat-square)](Chart.yaml)
+[![Version: 0.5.1](https://img.shields.io/badge/Version-0.5.1-informational?style=flat-square)](Chart.yaml)
+[![AppVersion: 7.1.2](https://img.shields.io/badge/AppVersion-7.1.2-informational?style=flat-square)](Chart.yaml)
 
 Movie organizer/manager for usenet and torrent users
 
